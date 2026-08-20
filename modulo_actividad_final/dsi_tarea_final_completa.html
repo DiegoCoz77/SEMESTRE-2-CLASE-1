@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad Final - IES Misioneros Monfortianos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- 4. Personalización con variables y utilidades CSS de Bootstrap -->
+  <style>
+    :root {
+      /* Sobrescribimos las variables globales de color de Bootstrap */
+      --bs-primary: #6a1b9a;
+      --bs-primary-rgb: 106, 27, 154;
+      --bs-body-font-family: 'Segoe UI', sans-serif;
+    }
+
+    .navbar, .btn-primary, .bg-primary {
+      background-color: var(--bs-primary) !important;
+    }
+    .btn-primary {
+      border-color: var(--bs-primary) !important;
+    }
+    .btn-primary:hover {
+      background-color: #4a1268 !important;
+      border-color: #4a1268 !important;
+    }
+    .text-primary {
+      color: var(--bs-primary) !important;
+    }
+    .card {
+      transition: transform 0.2s ease;
+      border-top: 4px solid var(--bs-primary);
+    }
+    .card:hover {
+      transform: translateY(-6px);
+    }
+    footer {
+      background-color: #2c0a3e;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Encabezado con Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">
+        <i class="bi bi-mortarboard-fill me-2"></i>IES Misioneros Monfortianos
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Bienvenida -->
+  <header id="inicio" class="text-center py-5 bg-light">
+    <div class="container">
+      <h1 class="fw-bold text-primary">Programa Formativo DSI</h1>
+      <p class="lead text-muted">Desarrollo de Sistema de Información — Programación Web</p>
+    </div>
+  </header>
+
+  <!-- 2. Sección principal con grilla de al menos 3 cards -->
+  <main id="servicios" class="container my-5">
+    <h2 class="text-center mb-5">Nuestros Servicios Académicos</h2>
+    <div class="row g-4">
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm p-4 text-center">
+          <i class="bi bi-code-slash display-4 text-primary mb-3"></i>
+          <h5 class="fw-bold">Programación Web</h5>
+          <p class="text-muted">Aprende HTML, CSS, Bootstrap y JavaScript aplicados a proyectos reales.</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm p-4 text-center">
+          <i class="bi bi-database-fill-gear display-4 text-primary mb-3"></i>
+          <h5 class="fw-bold">Administración de Servidores</h5>
+          <p class="text-muted">Configura, asegura y administra infraestructura para empresas.</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm p-4 text-center">
+          <i class="bi bi-diagram-3-fill display-4 text-primary mb-3"></i>
+          <h5 class="fw-bold">Fundamentos de Innovación</h5>
+          <p class="text-muted">Desarrolla proyectos de investigación tecnológica aplicada.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- 3. Formulario de contacto al final de la página -->
+  <section id="contacto" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contáctanos</h2>
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+          <div class="card shadow-sm p-4">
+            <form class="row g-3">
+              <div class="col-12">
+                <label class="form-label">Nombre completo</label>
+                <input type="text" class="form-control" placeholder="Ej. Diego Coz">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Correo electrónico</label>
+                <input type="email" class="form-control" placeholder="usuario@iestpmonfortianos.edu.pe">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Mensaje</label>
+                <textarea class="form-control" rows="4" placeholder="Escribe tu consulta..."></textarea>
+              </div>
+              <div class="col-12 text-end">
+                <button type="submit" class="btn btn-primary px-4">Enviar mensaje</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-white text-center py-3">
+    <small>&copy; 2026 IES "Misioneros Monfortianos" — Programación Web</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
